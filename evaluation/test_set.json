@@ -1,0 +1,25 @@
+[
+  {
+    "question": "What are the main advantages of retrieval-augmented generation over fine-tuning for knowledge-intensive tasks?",
+    "ground_truth": "RAG avoids catastrophic forgetting, requires no retraining when knowledge updates, and provides traceable citations to source documents, while fine-tuning bakes knowledge into weights with no provenance.",
+    "ground_truth_contexts": [
+      "RAG systems retrieve relevant documents at inference time, allowing knowledge to be updated without retraining the model.",
+      "Unlike fine-tuned models, RAG provides explicit citations to source documents, improving transparency and verifiability."
+    ]
+  },
+  {
+    "question": "How does BM25 compare to dense retrieval methods in terms of recall and latency?",
+    "ground_truth": "BM25 offers low latency and strong recall for keyword-heavy queries but struggles with semantic matching. Dense retrieval has higher latency due to ANN search but captures semantic similarity. Hybrid approaches combining both typically outperform either alone.",
+    "ground_truth_contexts": [
+      "BM25 is an efficient sparse retrieval method that excels at exact keyword matching but lacks semantic understanding.",
+      "Dense retrieval using approximate nearest neighbor search captures semantic similarity but requires more compute at query time."
+    ]
+  },
+  {
+    "question": "What evaluation metrics are most commonly used for RAG systems?",
+    "ground_truth": "Common RAG evaluation metrics include faithfulness (is the answer grounded in retrieved context?), answer relevancy (does the answer address the question?), context recall (does the retrieved context cover the answer?), and context precision (is retrieved context free of noise?).",
+    "ground_truth_contexts": [
+      "RAGAS provides automated metrics for evaluating RAG pipelines including faithfulness, answer relevancy, context recall, and context precision."
+    ]
+  }
+]
