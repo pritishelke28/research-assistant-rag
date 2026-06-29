@@ -18,11 +18,10 @@ class LLMProvider:
     def _build_client(self):
         if self.provider == "openai":
             from openai import OpenAI
-            return OpenAI(api_key=settings.openai_api_key)
-        else:
-            from anthropic import Anthropic
-            return Anthropic(api_key=settings.anthropic_api_key)
-
+            return OpenAI(
+        api_key=settings.openai_api_key,
+        base_url="https://api.groq.com/openai/v1"
+    )
     def complete(
         self,
         prompt: str,

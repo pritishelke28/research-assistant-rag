@@ -44,7 +44,7 @@ Return ONLY a JSON array of strings. Example: ["What is X?", "How does Y relate 
 
 Question: {question}"""
 
-    raw = llm.complete(prompt, max_tokens=256, json_mode=True)
+    raw = llm.complete(prompt, max_tokens=256, json_mode=False)
 
     try:
         sub_qs = json.loads(raw)
@@ -192,7 +192,7 @@ Generated answer:
 
 Reply with ONLY a JSON object: {{"grounded": true/false, "issues": "description or empty string"}}"""
 
-    raw = llm.complete(prompt, max_tokens=200, json_mode=True)
+    raw = llm.complete(prompt, max_tokens=200, json_mode=False)
 
     try:
         result = json.loads(raw)
